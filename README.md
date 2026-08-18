@@ -1,3 +1,5 @@
+
+
 [![Discord](https://img.shields.io/discord/417478014285381636.svg?label=discord&logo=discord&color=informational)](https://discord.gg/hYE2GAM)
 # Zomboid-Server with -Stats-Reporter
 a package that grabs information from a running project zomboid server &amp; posts to a database to be displayed on a webpage or with a discord bot.
@@ -33,7 +35,7 @@ map_t.bin seems to take some time for the server to create. Might be waiting for
 Here is a quick overview of the services in the compose file:
 
 ### Frontend
-The frontend is a small ReactJS page that reads from the database and displays the list of players and some game setting data.
+The frontend is a small ReactJS page that reads from the backend and displays the list of players and some game setting data.
 
 ### Backend(API)
 This is a small nodejs script that reads from the database for the frontend & the discord bot.
